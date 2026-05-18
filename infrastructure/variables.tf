@@ -27,3 +27,12 @@ variable "environment" {
   default = "dev"
 
 }
+variable "github_repo" {
+
+  description = "GitHub repository allowed to assume the GitHub Actions role"
+
+  type = string
+
+  default = "Jordanwray24/enterprise-cicd-platform"
+
+}

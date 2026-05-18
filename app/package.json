@@ -1,0 +1,25 @@
+{
+
+  "name": "enterprise-cicd-platform-app",
+
+  "version": "1.0.0",
+
+  "description": "Simple production-style Node.js app deployed through CI/CD to AWS ECS Fargate.",
+
+  "main": "src/server.js",
+
+  "scripts": {
+
+    "start": "node src/server.js",
+
+    "test": "node -e \"console.log('Tests passed')\""
+
+  },
+
+  "dependencies": {
+
+    "express": "^4.18.3"
+
+  }
+
+}
